@@ -57,10 +57,11 @@ Menu*Interface
 4. Delete Student
 5.*Exit
 
-   Sample Input*
-Enter Roll Number: 101*Enter Name: Rahul
+   Sample Input
+Enter Roll Number: 101
+Enter Name: Rahul
 Enter Marks: *9.5
-##*📊 Sample Output
+ Sample Output
 
 Student*Found!
 
