@@ -12,7 +12,6 @@ struct Student {
 
 typedef struct Student Node;
 
-// Create new node
 Node* createNode(int roll, char name[], float marks) {
     Node* newNode = (Node*)malloc(sizeof(Node));
 
@@ -26,7 +25,6 @@ Node* createNode(int roll, char name[], float marks) {
     return newNode;
 }
 
-// Insert Student
 Node* insert(Node* root, int roll, char name[], float marks) {
 
     if(root == NULL)
@@ -44,7 +42,6 @@ Node* insert(Node* root, int roll, char name[], float marks) {
     return root;
 }
 
-// Search Student
 Node* search(Node* root, int roll) {
 
     if(root == NULL || root->roll == roll)
@@ -56,7 +53,6 @@ Node* search(Node* root, int roll) {
     return search(root->right, roll);
 }
 
-// Display Records
 void inorder(Node* root) {
 
     if(root != NULL) {
@@ -70,7 +66,6 @@ void inorder(Node* root) {
     }
 }
 
-// Find minimum value node
 Node* minValue(Node* node) {
 
     Node* current = node;
@@ -81,7 +76,6 @@ Node* minValue(Node* node) {
     return current;
 }
 
-// Delete Student
 Node* deleteNode(Node* root, int roll) {
 
     if(root == NULL)
